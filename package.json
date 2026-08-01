@@ -5,7 +5,6 @@
   "homepage": "https://github.com/manufosela/generator-litelement-webcomponent",
   "author": {
     "name": "manufosela",
-    "email": "manufosela@gmail.com",
     "url": "https://manufosela.es"
   },
   "type": "module",
